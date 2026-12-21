@@ -1,18 +1,18 @@
 {
-  "timestamp": "2026-12-21 08:00:42 UTC",
+  "timestamp": "2026-12-21 08:15:47 UTC",
   "servers": {
     "cluster33": {
     "hostname": "cluster33",
-    "query_time": "2026-12-21T08:00:02.587858",
+    "query_time": "2026-12-21T08:15:02.273861",
     "gpus": [
         {
             "index": 0,
             "uuid": "GPU-4b885809-98cb-54b5-315f-d2550f6a1aac",
             "name": "NVIDIA GeForce RTX 3090",
-            "temperature.gpu": 87,
-            "fan.speed": 71,
-            "utilization.gpu": 100,
-            "power.draw": 333,
+            "temperature.gpu": 88,
+            "fan.speed": 67,
+            "utilization.gpu": 99,
+            "power.draw": 307,
             "enforced.power.limit": 350,
             "memory.used": 12770,
             "memory.total": 24576,
@@ -41,12 +41,12 @@
             "index": 1,
             "uuid": "GPU-a9a7487c-9451-07b0-850d-1ffde725c539",
             "name": "NVIDIA GeForce RTX 3090",
-            "temperature.gpu": 39,
-            "fan.speed": 30,
-            "utilization.gpu": 0,
-            "power.draw": 23,
+            "temperature.gpu": 76,
+            "fan.speed": 38,
+            "utilization.gpu": 33,
+            "power.draw": 200,
             "enforced.power.limit": 350,
-            "memory.used": 3464,
+            "memory.used": 4681,
             "memory.total": 24576,
             "processes": [
                 {
@@ -54,6 +54,12 @@
                     "command": "python",
                     "gpu_memory_usage": 3140,
                     "pid": 42707
+                },
+                {
+                    "username": "chenyiha24",
+                    "command": "ld-linux-x86-64.so.2",
+                    "gpu_memory_usage": 1214,
+                    "pid": 77182
                 }
             ]
         },
@@ -61,10 +67,10 @@
             "index": 2,
             "uuid": "GPU-44dd878e-f992-d961-9ada-b254a0d6bef9",
             "name": "NVIDIA GeForce RTX 3090",
-            "temperature.gpu": 81,
-            "fan.speed": 47,
+            "temperature.gpu": 83,
+            "fan.speed": 43,
             "utilization.gpu": 99,
-            "power.draw": 327,
+            "power.draw": 324,
             "enforced.power.limit": 350,
             "memory.used": 12770,
             "memory.total": 24576,
@@ -93,9 +99,9 @@
             "index": 3,
             "uuid": "GPU-92abbadb-32ce-52ea-a581-ad2bdf37cffd",
             "name": "NVIDIA GeForce RTX 3090",
-            "temperature.gpu": 80,
-            "fan.speed": 79,
-            "utilization.gpu": 99,
+            "temperature.gpu": 84,
+            "fan.speed": 65,
+            "utilization.gpu": 100,
             "power.draw": 327,
             "enforced.power.limit": 350,
             "memory.used": 12770,
@@ -125,23 +131,30 @@
             "index": 4,
             "uuid": "GPU-cd506af7-0384-e7a0-4479-273045eb076a",
             "name": "NVIDIA GeForce RTX 3090",
-            "temperature.gpu": 35,
-            "fan.speed": 30,
-            "utilization.gpu": 0,
-            "power.draw": 23,
+            "temperature.gpu": 70,
+            "fan.speed": 36,
+            "utilization.gpu": 39,
+            "power.draw": 187,
             "enforced.power.limit": 350,
-            "memory.used": 318,
+            "memory.used": 1538,
             "memory.total": 24576,
-            "processes": []
+            "processes": [
+                {
+                    "username": "chenyiha24",
+                    "command": "ld-linux-x86-64.so.2",
+                    "gpu_memory_usage": 1214,
+                    "pid": 76918
+                }
+            ]
         },
         {
             "index": 5,
             "uuid": "GPU-05f63100-c6a8-57d1-caa7-5d895c2bbaf7",
             "name": "NVIDIA GeForce RTX 3090",
-            "temperature.gpu": 72,
-            "fan.speed": 94,
+            "temperature.gpu": 73,
+            "fan.speed": 87,
             "utilization.gpu": 100,
-            "power.draw": 333,
+            "power.draw": 325,
             "enforced.power.limit": 350,
             "memory.used": 12770,
             "memory.total": 24576,
@@ -171,13 +184,13 @@
     "cluster34": {
     "hostname": "cluster34",
     "driver_version": "530.30.02",
-    "query_time": "2026-12-21T08:00:03.593563",
+    "query_time": "2026-12-21T08:15:03.278122",
     "gpus": [
         {
             "index": 0,
             "uuid": "GPU-bef059db-1495-2d3a-37b2-ba435ade6035",
             "name": "Tesla V100-PCIE-32GB",
-            "temperature.gpu": 29,
+            "temperature.gpu": 28,
             "fan.speed": null,
             "utilization.gpu": 0,
             "utilization.enc": 0,
@@ -192,48 +205,96 @@
             "index": 1,
             "uuid": "GPU-fda42746-90f7-3bed-2609-b45aa0002b86",
             "name": "Tesla V100-PCIE-32GB",
-            "temperature.gpu": 24,
+            "temperature.gpu": 65,
             "fan.speed": null,
-            "utilization.gpu": 0,
+            "utilization.gpu": 100,
             "utilization.enc": 0,
             "utilization.dec": 0,
-            "power.draw": 23,
+            "power.draw": 202,
             "enforced.power.limit": 250,
-            "memory.used": 0,
+            "memory.used": 13136,
             "memory.total": 32768,
-            "processes": []
+            "processes": [
+                {
+                    "username": "rwang0109",
+                    "command": "python",
+                    "full_command": [
+                        "/DATA/DATANAS1/rw/tools/miniconda3-glibc227/envs/MVSC_glibc227/bin/python",
+                        "-u",
+                        "evaluate36.py",
+                        "runs/cifar100_F4_s42"
+                    ],
+                    "gpu_memory_usage": 13132,
+                    "cpu_percent": 99.6,
+                    "cpu_memory_usage": 933117952,
+                    "pid": 1530
+                }
+            ]
         }
     ]
 },
     "cluster35": {
     "hostname": "cluster35",
-    "query_time": "2026-12-21T16:00:04.342230",
+    "query_time": "2026-12-21T16:15:04.029390",
     "gpus": [
         {
             "index": 0,
             "uuid": "GPU-d96644b2-54ce-d455-86a0-8de9f62738cf",
             "name": "NVIDIA GeForce RTX 3090",
-            "temperature.gpu": 60,
-            "fan.speed": 55,
-            "utilization.gpu": 67,
-            "power.draw": 286,
+            "temperature.gpu": 26,
+            "fan.speed": 30,
+            "utilization.gpu": 0,
+            "power.draw": 15,
             "enforced.power.limit": 350,
-            "memory.used": 2429,
+            "memory.used": 452,
             "memory.total": 24576,
-            "processes": [
-                {
-                    "username": "rwang0109",
-                    "command": "python",
-                    "gpu_memory_usage": 1968,
-                    "pid": 823000
-                }
-            ]
+            "processes": []
         },
         {
             "index": 1,
             "uuid": "GPU-6a99c457-ab70-9917-5af5-f9faadc2d01e",
             "name": "NVIDIA GeForce RTX 3090",
-            "temperature.gpu": 27,
+            "temperature.gpu": 63,
+            "fan.speed": 61,
+            "utilization.gpu": 19,
+            "power.draw": 187,
+            "enforced.power.limit": 350,
+            "memory.used": 1677,
+            "memory.total": 24576,
+            "processes": [
+                {
+                    "username": "chenyiha24",
+                    "command": "python",
+                    "gpu_memory_usage": 1216,
+                    "pid": 834964
+                }
+            ]
+        },
+        {
+            "index": 2,
+            "uuid": "GPU-9292c758-057a-f2d5-712a-a4047f7f9a38",
+            "name": "NVIDIA GeForce RTX 3090",
+            "temperature.gpu": 52,
+            "fan.speed": 42,
+            "utilization.gpu": 36,
+            "power.draw": 178,
+            "enforced.power.limit": 350,
+            "memory.used": 1657,
+            "memory.total": 24576,
+            "processes": [
+                {
+                    "username": "chenyiha24",
+                    "command": "python",
+                    "gpu_memory_usage": 1196,
+                    "pid": 834965
+                }
+            ]
+        },
+        {
+            "index": 3,
+            "uuid": "GPU-49e05f12-57e1-35a0-37c8-21eaf2bb051d",
+            "name": "NVIDIA GeForce RTX 3090",
+            "temperature.gpu": 30,
             "fan.speed": 30,
             "utilization.gpu": 0,
             "power.draw": 29,
@@ -243,55 +304,22 @@
             "processes": []
         },
         {
-            "index": 2,
-            "uuid": "GPU-9292c758-057a-f2d5-712a-a4047f7f9a38",
-            "name": "NVIDIA GeForce RTX 3090",
-            "temperature.gpu": 28,
-            "fan.speed": 30,
-            "utilization.gpu": 0,
-            "power.draw": 24,
-            "enforced.power.limit": 350,
-            "memory.used": 452,
-            "memory.total": 24576,
-            "processes": []
-        },
-        {
-            "index": 3,
-            "uuid": "GPU-49e05f12-57e1-35a0-37c8-21eaf2bb051d",
-            "name": "NVIDIA GeForce RTX 3090",
-            "temperature.gpu": 68,
-            "fan.speed": 67,
-            "utilization.gpu": 73,
-            "power.draw": 289,
-            "enforced.power.limit": 350,
-            "memory.used": 2483,
-            "memory.total": 24576,
-            "processes": [
-                {
-                    "username": "rwang0109",
-                    "command": "python",
-                    "gpu_memory_usage": 2022,
-                    "pid": 822999
-                }
-            ]
-        },
-        {
             "index": 4,
             "uuid": "GPU-ddab871c-d50c-3b73-b794-5bd95803752b",
             "name": "NVIDIA GeForce RTX 3090",
-            "temperature.gpu": 65,
-            "fan.speed": 92,
-            "utilization.gpu": 71,
+            "temperature.gpu": 66,
+            "fan.speed": 99,
+            "utilization.gpu": 100,
             "power.draw": 295,
             "enforced.power.limit": 350,
-            "memory.used": 2297,
+            "memory.used": 13955,
             "memory.total": 24576,
             "processes": [
                 {
                     "username": "rwang0109",
                     "command": "python",
-                    "gpu_memory_usage": 1836,
-                    "pid": 824306
+                    "gpu_memory_usage": 13494,
+                    "pid": 837491
                 }
             ]
         },
@@ -299,41 +327,34 @@
             "index": 5,
             "uuid": "GPU-402e0320-b94c-f231-5c78-263b63cec936",
             "name": "NVIDIA GeForce RTX 3090",
-            "temperature.gpu": 67,
-            "fan.speed": 96,
-            "utilization.gpu": 79,
-            "power.draw": 300,
+            "temperature.gpu": 32,
+            "fan.speed": 30,
+            "utilization.gpu": 0,
+            "power.draw": 19,
             "enforced.power.limit": 350,
-            "memory.used": 2429,
+            "memory.used": 452,
             "memory.total": 24576,
-            "processes": [
-                {
-                    "username": "rwang0109",
-                    "command": "python",
-                    "gpu_memory_usage": 1968,
-                    "pid": 824305
-                }
-            ]
+            "processes": []
         }
     ]
 },
     "cluster36": {
     "hostname": "cluster36",
     "driver_version": "535.86.10",
-    "query_time": "2026-12-21T08:00:05.478059",
+    "query_time": "2026-12-21T08:15:05.144899",
     "gpus": [
         {
             "index": 0,
             "uuid": "GPU-127fd698-4561-94e3-a820-6573f68fcbc1",
             "name": "NVIDIA GeForce RTX 4090",
-            "temperature.gpu": 66,
-            "fan.speed": 66,
+            "temperature.gpu": 65,
+            "fan.speed": 56,
             "utilization.gpu": 100,
             "utilization.enc": 0,
             "utilization.dec": 0,
-            "power.draw": 443,
+            "power.draw": 447,
             "enforced.power.limit": 450,
-            "memory.used": 16769,
+            "memory.used": 16771,
             "memory.total": 24564,
             "processes": [
                 {
@@ -344,9 +365,9 @@
                         "-u",
                         "train.py"
                     ],
-                    "gpu_memory_usage": 16756,
-                    "cpu_percent": 99.4,
-                    "cpu_memory_usage": 65326460928,
+                    "gpu_memory_usage": 16758,
+                    "cpu_percent": 99.5,
+                    "cpu_memory_usage": 65388703744,
                     "pid": 2005199
                 }
             ]
@@ -355,12 +376,113 @@
             "index": 1,
             "uuid": "GPU-27e3938a-c9bb-24e0-15ab-f6a391ed074e",
             "name": "NVIDIA GeForce RTX 4090",
-            "temperature.gpu": 45,
-            "fan.speed": 41,
-            "utilization.gpu": 64,
+            "temperature.gpu": 31,
+            "fan.speed": 40,
+            "utilization.gpu": 0,
             "utilization.enc": 0,
             "utilization.dec": 0,
-            "power.draw": 208,
+            "power.draw": 124,
+            "enforced.power.limit": 450,
+            "memory.used": 5391,
+            "memory.total": 24564,
+            "processes": [
+                {
+                    "username": "qcy22",
+                    "command": "python",
+                    "full_command": [
+                        "/home/qcy22/miniconda3/envs/diffsynth-studio/bin/python",
+                        "/DATA/DATANAS1/qcy22/adg_image_eval/eval_image_metrics.py",
+                        "--manifest",
+                        "/DATA/DATANAS1/qcy22/adg_image_eval/coco500_manifest.json",
+                        "--real-dir",
+                        "/DATA/DATANAS1/hrz/dataset/MSCOCO/val2017",
+                        "--max-images",
+                        "100",
+                        "--out-json",
+                        "/DATA/DATANAS1/qcy22/adg_image_eval/scores_wh_vbayes_n100.json",
+                        "--run-dirs",
+                        "/DATA/DATANAS1/qcy22/adg_image_eval/runs_new/sd35_wh_vbayes_w10_s10",
+                        "/DATA/DATANAS1/qcy22/adg_image_eval/runs_new/sana_wh_vbayes_w10_s10",
+                        "/DATA/DATANAS1/qcy22/adg_image_eval/runs50_new/sd35_wh_vbayes_w10_s50"
+                    ],
+                    "gpu_memory_usage": 5382,
+                    "cpu_percent": 1870.4,
+                    "cpu_memory_usage": 2595106816,
+                    "pid": 2058951
+                }
+            ]
+        },
+        {
+            "index": 2,
+            "uuid": "GPU-e53bc8b5-4168-a9f7-ad4c-52436d9e3a70",
+            "name": "NVIDIA GeForce RTX 4090",
+            "temperature.gpu": 67,
+            "fan.speed": 60,
+            "utilization.gpu": 100,
+            "utilization.enc": 0,
+            "utilization.dec": 0,
+            "power.draw": 443,
+            "enforced.power.limit": 450,
+            "memory.used": 16773,
+            "memory.total": 24564,
+            "processes": [
+                {
+                    "username": "rwang0109",
+                    "command": "python",
+                    "full_command": [
+                        "/DATA/DATANAS1/rw/AerialDojoRW/AerialDojoJEPAEval/.venv-cluster35/bin/python",
+                        "-u",
+                        "train.py"
+                    ],
+                    "gpu_memory_usage": 16760,
+                    "cpu_percent": 99.5,
+                    "cpu_memory_usage": 65353777152,
+                    "pid": 2005200
+                }
+            ]
+        },
+        {
+            "index": 3,
+            "uuid": "GPU-6d9997f0-be2d-9c6e-6ece-154279d3780a",
+            "name": "NVIDIA GeForce RTX 4090",
+            "temperature.gpu": 48,
+            "fan.speed": 34,
+            "utilization.gpu": 61,
+            "utilization.enc": 0,
+            "utilization.dec": 0,
+            "power.draw": 200,
+            "enforced.power.limit": 450,
+            "memory.used": 1993,
+            "memory.total": 24564,
+            "processes": [
+                {
+                    "username": "rwang0109",
+                    "command": "python",
+                    "full_command": [
+                        "/DATA/DATANAS1/rw/tools/miniconda3/envs/MVSC/bin/python",
+                        "-u",
+                        "train_aff.py",
+                        "cifar100",
+                        "control",
+                        "42"
+                    ],
+                    "gpu_memory_usage": 1984,
+                    "cpu_percent": 109.3,
+                    "cpu_memory_usage": 1361444864,
+                    "pid": 2054328
+                }
+            ]
+        },
+        {
+            "index": 4,
+            "uuid": "GPU-6dd6f207-85b7-8404-2c92-cfe7e7e6a2ba",
+            "name": "NVIDIA GeForce RTX 4090",
+            "temperature.gpu": 58,
+            "fan.speed": 44,
+            "utilization.gpu": 58,
+            "utilization.enc": 0,
+            "utilization.dec": 0,
+            "power.draw": 193,
             "enforced.power.limit": 450,
             "memory.used": 2179,
             "memory.total": 24564,
@@ -377,102 +499,9 @@
                         "0"
                     ],
                     "gpu_memory_usage": 2170,
-                    "cpu_percent": 99.4,
-                    "cpu_memory_usage": 1366282240,
-                    "pid": 2038048
-                }
-            ]
-        },
-        {
-            "index": 2,
-            "uuid": "GPU-e53bc8b5-4168-a9f7-ad4c-52436d9e3a70",
-            "name": "NVIDIA GeForce RTX 4090",
-            "temperature.gpu": 67,
-            "fan.speed": 65,
-            "utilization.gpu": 100,
-            "utilization.enc": 0,
-            "utilization.dec": 0,
-            "power.draw": 434,
-            "enforced.power.limit": 450,
-            "memory.used": 16769,
-            "memory.total": 24564,
-            "processes": [
-                {
-                    "username": "rwang0109",
-                    "command": "python",
-                    "full_command": [
-                        "/DATA/DATANAS1/rw/AerialDojoRW/AerialDojoJEPAEval/.venv-cluster35/bin/python",
-                        "-u",
-                        "train.py"
-                    ],
-                    "gpu_memory_usage": 16756,
-                    "cpu_percent": 99.4,
-                    "cpu_memory_usage": 65311989760,
-                    "pid": 2005200
-                }
-            ]
-        },
-        {
-            "index": 3,
-            "uuid": "GPU-6d9997f0-be2d-9c6e-6ece-154279d3780a",
-            "name": "NVIDIA GeForce RTX 4090",
-            "temperature.gpu": 47,
-            "fan.speed": 42,
-            "utilization.gpu": 0,
-            "utilization.enc": 0,
-            "utilization.dec": 0,
-            "power.draw": 135,
-            "enforced.power.limit": 450,
-            "memory.used": 2179,
-            "memory.total": 24564,
-            "processes": [
-                {
-                    "username": "rwang0109",
-                    "command": "python",
-                    "full_command": [
-                        "/DATA/DATANAS1/rw/tools/miniconda3/envs/MVSC/bin/python",
-                        "-u",
-                        "train_aff.py",
-                        "tinyimagenet",
-                        "mild",
-                        "0"
-                    ],
-                    "gpu_memory_usage": 2170,
-                    "cpu_percent": 0.0,
-                    "cpu_memory_usage": 1361117184,
-                    "pid": 2038047
-                }
-            ]
-        },
-        {
-            "index": 4,
-            "uuid": "GPU-6dd6f207-85b7-8404-2c92-cfe7e7e6a2ba",
-            "name": "NVIDIA GeForce RTX 4090",
-            "temperature.gpu": 61,
-            "fan.speed": 52,
-            "utilization.gpu": 74,
-            "utilization.enc": 0,
-            "utilization.dec": 0,
-            "power.draw": 238,
-            "enforced.power.limit": 450,
-            "memory.used": 2179,
-            "memory.total": 24564,
-            "processes": [
-                {
-                    "username": "rwang0109",
-                    "command": "python",
-                    "full_command": [
-                        "/DATA/DATANAS1/rw/tools/miniconda3/envs/MVSC/bin/python",
-                        "-u",
-                        "train_aff.py",
-                        "tinyimagenet",
-                        "full",
-                        "0"
-                    ],
-                    "gpu_memory_usage": 2170,
-                    "cpu_percent": 99.4,
-                    "cpu_memory_usage": 1359933440,
-                    "pid": 2038046
+                    "cpu_percent": 99.5,
+                    "cpu_memory_usage": 1365295104,
+                    "pid": 2055168
                 }
             ]
         }
@@ -480,13 +509,13 @@
 },
     "cluster38": {
     "hostname": "cluster38",
-    "query_time": "2026-12-21T08:00:06.265569",
+    "query_time": "2026-12-21T08:15:05.916446",
     "gpus": [
         {
             "index": 0,
             "uuid": "GPU-e8c7f00e-18ce-e617-f7aa-da069f311387",
             "name": "NVIDIA A100-SXM4-40GB",
-            "temperature.gpu": 25,
+            "temperature.gpu": 24,
             "fan.speed": null,
             "utilization.gpu": 0,
             "power.draw": 37,
@@ -506,9 +535,9 @@
             "index": 1,
             "uuid": "GPU-d711d697-6960-1c55-33be-8ec26abb338d",
             "name": "NVIDIA A100-SXM4-40GB",
-            "temperature.gpu": 62,
+            "temperature.gpu": 60,
             "fan.speed": null,
-            "utilization.gpu": 100,
+            "utilization.gpu": 98,
             "power.draw": 233,
             "enforced.power.limit": 400,
             "memory.used": 30469,
@@ -526,25 +555,25 @@
 },
     "cluster39": {
     "hostname": "cluster39",
-    "query_time": "2026-12-21T08:00:06.939682",
+    "query_time": "2026-12-21T08:15:07.068192",
     "gpus": [
         {
             "index": 0,
             "uuid": "GPU-07148b60-627c-ee3b-3ae9-ec9a69bce3db",
             "name": "NVIDIA A100-SXM4-40GB",
-            "temperature.gpu": 48,
+            "temperature.gpu": 47,
             "fan.speed": null,
-            "utilization.gpu": 87,
-            "power.draw": 207,
+            "utilization.gpu": 84,
+            "power.draw": 224,
             "enforced.power.limit": 400,
-            "memory.used": 2662,
+            "memory.used": 2663,
             "memory.total": 40960,
             "processes": [
                 {
                     "username": "rwang0109",
                     "command": "python",
                     "gpu_memory_usage": 2028,
-                    "pid": 2339828
+                    "pid": 2375062
                 }
             ]
         },
@@ -552,19 +581,19 @@
             "index": 1,
             "uuid": "GPU-056c5310-789a-c0af-1d69-b4a1ebeb5ddd",
             "name": "NVIDIA A100-SXM4-40GB",
-            "temperature.gpu": 51,
+            "temperature.gpu": 57,
             "fan.speed": null,
-            "utilization.gpu": 86,
-            "power.draw": 128,
+            "utilization.gpu": 96,
+            "power.draw": 205,
             "enforced.power.limit": 400,
-            "memory.used": 2796,
+            "memory.used": 22532,
             "memory.total": 40960,
             "processes": [
                 {
-                    "username": "rwang0109",
+                    "username": "qcy22",
                     "command": "python",
-                    "gpu_memory_usage": 2160,
-                    "pid": 2339827
+                    "gpu_memory_usage": 21896,
+                    "pid": 2356209
                 }
             ]
         },
@@ -572,20 +601,14 @@
             "index": 2,
             "uuid": "GPU-e82f9c04-dfde-ad3b-25d7-c1ec4441a319",
             "name": "NVIDIA A100-SXM4-40GB",
-            "temperature.gpu": 56,
+            "temperature.gpu": 42,
             "fan.speed": null,
             "utilization.gpu": 100,
-            "power.draw": 166,
+            "power.draw": 92,
             "enforced.power.limit": 400,
-            "memory.used": 24809,
+            "memory.used": 23120,
             "memory.total": 40960,
             "processes": [
-                {
-                    "username": "rwang0109",
-                    "command": "python",
-                    "gpu_memory_usage": 1684,
-                    "pid": 2130593
-                },
                 {
                     "username": "sbx24-srt",
                     "command": "python",
@@ -598,7 +621,7 @@
             "index": 3,
             "uuid": "GPU-8d3eaa53-369a-9ad8-4b9d-c1c5b601402d",
             "name": "NVIDIA A100-SXM4-40GB",
-            "temperature.gpu": 27,
+            "temperature.gpu": 26,
             "fan.speed": null,
             "utilization.gpu": 0,
             "power.draw": 32,
@@ -611,10 +634,10 @@
             "index": 4,
             "uuid": "GPU-9441b5cd-d720-540f-dead-742905dbf5ec",
             "name": "NVIDIA A100-SXM4-40GB",
-            "temperature.gpu": 44,
+            "temperature.gpu": 55,
             "fan.speed": null,
             "utilization.gpu": 100,
-            "power.draw": 224,
+            "power.draw": 217,
             "enforced.power.limit": 400,
             "memory.used": 23222,
             "memory.total": 40960,
@@ -631,12 +654,12 @@
             "index": 5,
             "uuid": "GPU-16b41a0e-474c-678a-16b6-dcd49cf89bec",
             "name": "NVIDIA A100-SXM4-40GB",
-            "temperature.gpu": 38,
+            "temperature.gpu": 55,
             "fan.speed": null,
-            "utilization.gpu": 96,
-            "power.draw": 90,
+            "utilization.gpu": 99,
+            "power.draw": 187,
             "enforced.power.limit": 400,
-            "memory.used": 15713,
+            "memory.used": 21785,
             "memory.total": 40960,
             "processes": [
                 {
@@ -648,13 +671,19 @@
                 {
                     "username": "sbx24-srt",
                     "command": "N_Island_0",
-                    "gpu_memory_usage": 4405,
+                    "gpu_memory_usage": 5553,
                     "pid": 2250302
+                },
+                {
+                    "username": "qcy22",
+                    "command": "python",
+                    "gpu_memory_usage": 4918,
+                    "pid": 2356210
                 },
                 {
                     "username": "sbx24-srt",
                     "command": "N_Island_0",
-                    "gpu_memory_usage": 4405,
+                    "gpu_memory_usage": 5553,
                     "pid": 2250302
                 }
             ]
@@ -663,10 +692,10 @@
             "index": 6,
             "uuid": "GPU-ec7b1061-842d-cb3b-885c-7171822c5bcd",
             "name": "NVIDIA A100-SXM4-40GB",
-            "temperature.gpu": 26,
+            "temperature.gpu": 25,
             "fan.speed": null,
             "utilization.gpu": 0,
-            "power.draw": 34,
+            "power.draw": 33,
             "enforced.power.limit": 400,
             "memory.used": 40194,
             "memory.total": 40960,
@@ -689,12 +718,12 @@
             "index": 7,
             "uuid": "GPU-6a6c876a-25c5-a9b7-5edc-f21ca1fd539e",
             "name": "NVIDIA A100-SXM4-40GB",
-            "temperature.gpu": 37,
+            "temperature.gpu": 50,
             "fan.speed": null,
-            "utilization.gpu": 96,
-            "power.draw": 103,
+            "utilization.gpu": 100,
+            "power.draw": 233,
             "enforced.power.limit": 400,
-            "memory.used": 15722,
+            "memory.used": 21563,
             "memory.total": 40960,
             "processes": [
                 {
@@ -706,13 +735,19 @@
                 {
                     "username": "sbx24-srt",
                     "command": "N_Island_0",
-                    "gpu_memory_usage": 4453,
+                    "gpu_memory_usage": 4764,
                     "pid": 2291049
+                },
+                {
+                    "username": "qcy22",
+                    "command": "python",
+                    "gpu_memory_usage": 5526,
+                    "pid": 2356211
                 },
                 {
                     "username": "sbx24-srt",
                     "command": "N_Island_0",
-                    "gpu_memory_usage": 4453,
+                    "gpu_memory_usage": 4764,
                     "pid": 2291049
                 }
             ]
@@ -721,16 +756,16 @@
 },
     "cluster40": {
     "hostname": "cluster40",
-    "query_time": "2026-12-21T16:00:07.799159",
+    "query_time": "2026-12-21T16:15:07.945149",
     "gpus": [
         {
             "index": 0,
             "uuid": "GPU-0e2abb26-883f-5680-7e8b-e07c279ae5a5",
             "name": "NVIDIA A100-SXM4-40GB",
-            "temperature.gpu": 31,
+            "temperature.gpu": 29,
             "fan.speed": null,
             "utilization.gpu": 100,
-            "power.draw": 62,
+            "power.draw": 61,
             "enforced.power.limit": 400,
             "memory.used": 648,
             "memory.total": 40960,
@@ -747,20 +782,14 @@
             "index": 1,
             "uuid": "GPU-030d2a5f-dc5a-127d-d171-f278ae99e7e3",
             "name": "NVIDIA A100-SXM4-40GB",
-            "temperature.gpu": 45,
+            "temperature.gpu": 22,
             "fan.speed": null,
-            "utilization.gpu": 89,
-            "power.draw": 153,
+            "utilization.gpu": 0,
+            "power.draw": 28,
             "enforced.power.limit": 400,
-            "memory.used": 2863,
+            "memory.used": 644,
             "memory.total": 40960,
             "processes": [
-                {
-                    "username": "rwang0109",
-                    "command": "python",
-                    "gpu_memory_usage": 2214,
-                    "pid": 1048556
-                },
                 {
                     "username": "gdm",
                     "command": "Xorg",
@@ -773,20 +802,14 @@
             "index": 2,
             "uuid": "GPU-58375de7-a8aa-e327-2b05-ec6d1345517c",
             "name": "NVIDIA A100-SXM4-40GB",
-            "temperature.gpu": 44,
+            "temperature.gpu": 22,
             "fan.speed": null,
-            "utilization.gpu": 82,
-            "power.draw": 109,
+            "utilization.gpu": 0,
+            "power.draw": 33,
             "enforced.power.limit": 400,
-            "memory.used": 2912,
+            "memory.used": 692,
             "memory.total": 40960,
             "processes": [
-                {
-                    "username": "rwang0109",
-                    "command": "python",
-                    "gpu_memory_usage": 2214,
-                    "pid": 1048555
-                },
                 {
                     "username": "gdm",
                     "command": "Xorg",
@@ -823,10 +846,10 @@
             "index": 3,
             "uuid": "GPU-76b85bd0-f2ff-f322-9f75-07658f743dfb",
             "name": "NVIDIA A100-SXM4-40GB",
-            "temperature.gpu": 32,
+            "temperature.gpu": 30,
             "fan.speed": null,
-            "utilization.gpu": 41,
-            "power.draw": 80,
+            "utilization.gpu": 40,
+            "power.draw": 75,
             "enforced.power.limit": 400,
             "memory.used": 11152,
             "memory.total": 40960,
@@ -855,10 +878,10 @@
             "index": 4,
             "uuid": "GPU-e2aa0cab-8b14-5b4c-c147-422f14cfab3b",
             "name": "NVIDIA A100-SXM4-40GB",
-            "temperature.gpu": 26,
+            "temperature.gpu": 25,
             "fan.speed": null,
-            "utilization.gpu": 33,
-            "power.draw": 39,
+            "utilization.gpu": 40,
+            "power.draw": 38,
             "enforced.power.limit": 400,
             "memory.used": 34681,
             "memory.total": 40960,
@@ -893,10 +916,10 @@
             "index": 5,
             "uuid": "GPU-8eb87886-6673-6f82-341d-aa543aa8e03c",
             "name": "NVIDIA A100-SXM4-40GB",
-            "temperature.gpu": 31,
+            "temperature.gpu": 30,
             "fan.speed": null,
             "utilization.gpu": 99,
-            "power.draw": 86,
+            "power.draw": 77,
             "enforced.power.limit": 400,
             "memory.used": 7588,
             "memory.total": 40960,
@@ -937,10 +960,10 @@
             "index": 6,
             "uuid": "GPU-c8f7591e-030a-e5fc-bc2b-95c13a0d1f5c",
             "name": "NVIDIA A100-SXM4-40GB",
-            "temperature.gpu": 25,
+            "temperature.gpu": 23,
             "fan.speed": null,
             "utilization.gpu": 0,
-            "power.draw": 39,
+            "power.draw": 38,
             "enforced.power.limit": 400,
             "memory.used": 12533,
             "memory.total": 40960,
@@ -963,15 +986,15 @@
 },
     "cluster41": {
     "hostname": "cluster41",
-    "query_time": "2026-12-21T08:00:08.968775",
+    "query_time": "2026-12-21T08:15:09.406717",
     "gpus": [
         {
             "index": 0,
             "uuid": "GPU-0b571591-48ba-55b5-d7a8-27a7162fc4a9",
             "name": "NVIDIA A100-SXM4-40GB",
-            "temperature.gpu": 31,
+            "temperature.gpu": 30,
             "fan.speed": null,
-            "utilization.gpu": 53,
+            "utilization.gpu": 52,
             "power.draw": 80,
             "enforced.power.limit": 400,
             "memory.used": 32163,
@@ -1001,19 +1024,19 @@
             "index": 1,
             "uuid": "GPU-527b7eff-6277-1cde-b160-e38f634b621c",
             "name": "NVIDIA A100-SXM4-40GB",
-            "temperature.gpu": 45,
+            "temperature.gpu": 26,
             "fan.speed": null,
-            "utilization.gpu": 84,
-            "power.draw": 131,
+            "utilization.gpu": 0,
+            "power.draw": 37,
             "enforced.power.limit": 400,
-            "memory.used": 2556,
+            "memory.used": 6708,
             "memory.total": 40960,
             "processes": [
                 {
                     "username": "rwang0109",
                     "command": "python",
-                    "gpu_memory_usage": 2028,
-                    "pid": 1418333
+                    "gpu_memory_usage": 6180,
+                    "pid": 1452408
                 }
             ]
         },
@@ -1021,19 +1044,19 @@
             "index": 2,
             "uuid": "GPU-152f86d9-b8b4-f9ef-0c02-725572e43ad4",
             "name": "NVIDIA A100-SXM4-40GB",
-            "temperature.gpu": 46,
+            "temperature.gpu": 41,
             "fan.speed": null,
-            "utilization.gpu": 86,
-            "power.draw": 203,
+            "utilization.gpu": 70,
+            "power.draw": 113,
             "enforced.power.limit": 400,
-            "memory.used": 2688,
+            "memory.used": 2742,
             "memory.total": 40960,
             "processes": [
                 {
                     "username": "rwang0109",
                     "command": "python",
-                    "gpu_memory_usage": 2160,
-                    "pid": 1418331
+                    "gpu_memory_usage": 2214,
+                    "pid": 1424149
                 }
             ]
         },
@@ -1041,12 +1064,12 @@
             "index": 3,
             "uuid": "GPU-871d4f40-18b0-994f-ecee-dcd8905a8955",
             "name": "NVIDIA A100-SXM4-40GB",
-            "temperature.gpu": 29,
+            "temperature.gpu": 31,
             "fan.speed": null,
-            "utilization.gpu": 54,
-            "power.draw": 57,
+            "utilization.gpu": 91,
+            "power.draw": 58,
             "enforced.power.limit": 400,
-            "memory.used": 26192,
+            "memory.used": 29569,
             "memory.total": 40960,
             "processes": [
                 {
@@ -1058,14 +1081,14 @@
                 {
                     "username": "yhl24-srt",
                     "command": "python",
-                    "gpu_memory_usage": 3748,
-                    "pid": 1420531
+                    "gpu_memory_usage": 7133,
+                    "pid": 1424328
                 },
                 {
                     "username": "yhl24-srt",
                     "command": "python",
-                    "gpu_memory_usage": 3748,
-                    "pid": 1420531
+                    "gpu_memory_usage": 7133,
+                    "pid": 1424328
                 }
             ]
         },
@@ -1073,10 +1096,10 @@
             "index": 4,
             "uuid": "GPU-ae05bb03-3193-3b5d-8d9f-986931fe940c",
             "name": "NVIDIA A100-SXM4-40GB",
-            "temperature.gpu": 59,
+            "temperature.gpu": 57,
             "fan.speed": null,
             "utilization.gpu": 100,
-            "power.draw": 243,
+            "power.draw": 296,
             "enforced.power.limit": 400,
             "memory.used": 30184,
             "memory.total": 40960,
@@ -1093,19 +1116,19 @@
             "index": 5,
             "uuid": "GPU-01ec3987-1154-ffed-ecbc-ebbe68467ba2",
             "name": "NVIDIA A100-SXM4-40GB",
-            "temperature.gpu": 43,
+            "temperature.gpu": 37,
             "fan.speed": null,
-            "utilization.gpu": 88,
-            "power.draw": 177,
+            "utilization.gpu": 71,
+            "power.draw": 92,
             "enforced.power.limit": 400,
-            "memory.used": 2688,
+            "memory.used": 2556,
             "memory.total": 40960,
             "processes": [
                 {
                     "username": "rwang0109",
                     "command": "python",
-                    "gpu_memory_usage": 2160,
-                    "pid": 1418332
+                    "gpu_memory_usage": 2028,
+                    "pid": 1439351
                 }
             ]
         },
@@ -1113,10 +1136,10 @@
             "index": 6,
             "uuid": "GPU-a7cdcad6-23a6-32bb-ff9b-3b4109754843",
             "name": "NVIDIA A100-SXM4-40GB",
-            "temperature.gpu": 53,
+            "temperature.gpu": 51,
             "fan.speed": null,
-            "utilization.gpu": 92,
-            "power.draw": 195,
+            "utilization.gpu": 91,
+            "power.draw": 124,
             "enforced.power.limit": 400,
             "memory.used": 11615,
             "memory.total": 40960,
@@ -1139,10 +1162,10 @@
             "index": 7,
             "uuid": "GPU-5734d1fa-98eb-ccd8-5280-ecd2e544325b",
             "name": "NVIDIA A100-SXM4-40GB",
-            "temperature.gpu": 54,
+            "temperature.gpu": 52,
             "fan.speed": null,
-            "utilization.gpu": 92,
-            "power.draw": 144,
+            "utilization.gpu": 59,
+            "power.draw": 187,
             "enforced.power.limit": 400,
             "memory.used": 11618,
             "memory.total": 40960,
@@ -1166,20 +1189,20 @@
     "cluster42": {
     "hostname": "cluster42",
     "driver_version": "575.64.03",
-    "query_time": "2026-12-21T08:00:10.379354",
+    "query_time": "2026-12-21T08:15:10.896123",
     "gpus": [
         {
             "index": 0,
             "uuid": "GPU-418862be-3b12-fddb-411d-f3e7b391ff7b",
             "name": "NVIDIA A100-SXM4-80GB",
-            "temperature.gpu": 31,
+            "temperature.gpu": 29,
             "fan.speed": null,
-            "utilization.gpu": 74,
+            "utilization.gpu": 72,
             "utilization.enc": 0,
             "utilization.dec": 0,
             "power.draw": 84,
             "enforced.power.limit": 400,
-            "memory.used": 22175,
+            "memory.used": 22182,
             "memory.total": 81920,
             "processes": [
                 {
@@ -1195,7 +1218,7 @@
                     ],
                     "gpu_memory_usage": 19236,
                     "cpu_percent": 0.0,
-                    "cpu_memory_usage": 434401280,
+                    "cpu_memory_usage": 434384896,
                     "pid": 528205
                 },
                 {
@@ -1212,9 +1235,9 @@
                         "-ExecCmds=t.MaxFPS 10",
                         "--settings=/villa/wfeng/uav_workspace/UAV_ON/airsim_plugin/settings/64500/settings.json"
                     ],
-                    "gpu_memory_usage": 2842,
-                    "cpu_percent": 149.5,
-                    "cpu_memory_usage": 1725833216,
+                    "gpu_memory_usage": 2849,
+                    "cpu_percent": 149.4,
+                    "cpu_memory_usage": 1702326272,
                     "pid": 606432
                 }
             ]
@@ -1223,14 +1246,14 @@
             "index": 1,
             "uuid": "GPU-64a9fab7-153f-d9fa-a758-ac33ea505418",
             "name": "NVIDIA A100-SXM4-80GB",
-            "temperature.gpu": 51,
+            "temperature.gpu": 50,
             "fan.speed": null,
-            "utilization.gpu": 100,
+            "utilization.gpu": 99,
             "utilization.enc": 0,
             "utilization.dec": 0,
-            "power.draw": 231,
+            "power.draw": 230,
             "enforced.power.limit": 400,
-            "memory.used": 35305,
+            "memory.used": 35307,
             "memory.total": 81920,
             "processes": [
                 {
@@ -1268,8 +1291,8 @@
                         "/villa/wangzr27/AGL-MAGB/outputs/mm_jev_free_order_suite_v1/cds/stage2_config.json"
                     ],
                     "gpu_memory_usage": 27942,
-                    "cpu_percent": 99.3,
-                    "cpu_memory_usage": 13144117248,
+                    "cpu_percent": 99.0,
+                    "cpu_memory_usage": 13146632192,
                     "pid": 2295263
                 },
                 {
@@ -1325,9 +1348,9 @@
                         "--out-json",
                         "results/GOWM_P9_BLOCK_B/full_M2_L_nocross_id_random_s0.json"
                     ],
-                    "gpu_memory_usage": 6768,
-                    "cpu_percent": 119.4,
-                    "cpu_memory_usage": 5684994048,
+                    "gpu_memory_usage": 6770,
+                    "cpu_percent": 89.5,
+                    "cpu_memory_usage": 5325758464,
                     "pid": 721631
                 }
             ]
@@ -1341,22 +1364,55 @@
             "utilization.gpu": 0,
             "utilization.enc": 0,
             "utilization.dec": 0,
-            "power.draw": 43,
+            "power.draw": 49,
             "enforced.power.limit": 400,
-            "memory.used": 0,
+            "memory.used": 41755,
             "memory.total": 81920,
-            "processes": []
+            "processes": [
+                {
+                    "username": "lyj2333",
+                    "command": "python",
+                    "full_command": [
+                        "/home/jdh/nvme3/gsj_deploy/comfyui-h3/.venv/bin/python",
+                        "-u",
+                        "/home/jdh/nvme2/h3-speed-20261123/launch.py",
+                        "--listen",
+                        "127.0.0.1",
+                        "--port",
+                        "8695",
+                        "--preview-method",
+                        "none",
+                        "--use-sage-attention",
+                        "--disable-all-custom-nodes",
+                        "--whitelist-custom-nodes",
+                        "h3bench",
+                        "mod562",
+                        "ComfyUI-MiniMaxH3-FirstBlockCache-main",
+                        "ComfyUI-Spectrum-MiniMax-H3",
+                        "ComfyUI-H3-AudioRefine",
+                        "--extra-model-paths-config",
+                        "/home/jdh/nvme2/h3-research/runtime/models.yaml",
+                        "/mnt/h/c562/stream.yaml",
+                        "--output-directory",
+                        "/home/jdh/nvme2/h3-research/runtime/outputs"
+                    ],
+                    "gpu_memory_usage": 41672,
+                    "cpu_percent": 9.9,
+                    "cpu_memory_usage": 45263974400,
+                    "pid": 987979
+                }
+            ]
         },
         {
             "index": 3,
             "uuid": "GPU-b7216805-c081-24cf-f980-639103905ad4",
             "name": "NVIDIA A100-SXM4-80GB",
-            "temperature.gpu": 30,
+            "temperature.gpu": 28,
             "fan.speed": null,
             "utilization.gpu": 100,
             "utilization.enc": 0,
             "utilization.dec": 0,
-            "power.draw": 59,
+            "power.draw": 58,
             "enforced.power.limit": 400,
             "memory.used": 0,
             "memory.total": 81920,
@@ -1366,12 +1422,12 @@
             "index": 4,
             "uuid": "GPU-e1166bce-23c4-3fad-b809-679b9b7922ec",
             "name": "NVIDIA A100-SXM4-80GB",
-            "temperature.gpu": 29,
+            "temperature.gpu": 28,
             "fan.speed": null,
             "utilization.gpu": 100,
             "utilization.enc": 0,
             "utilization.dec": 0,
-            "power.draw": 65,
+            "power.draw": 64,
             "enforced.power.limit": 400,
             "memory.used": 222,
             "memory.total": 81920,
@@ -1391,7 +1447,7 @@
                         "--settings=/villa/wfeng/uav_workspace/UAV_ON/airsim_plugin/settings/64300/settings.json"
                     ],
                     "gpu_memory_usage": 34,
-                    "cpu_percent": 99.3,
+                    "cpu_percent": 98.9,
                     "cpu_memory_usage": 288595968,
                     "pid": 2317089
                 },
@@ -1410,7 +1466,7 @@
                         "--settings=/villa/wfeng/uav_workspace/UAV_ON/airsim_plugin/settings/64300/settings.json"
                     ],
                     "gpu_memory_usage": 34,
-                    "cpu_percent": 99.6,
+                    "cpu_percent": 99.4,
                     "cpu_memory_usage": 289202176,
                     "pid": 2352171
                 }
@@ -1420,14 +1476,14 @@
             "index": 5,
             "uuid": "GPU-0a206b27-a734-9d3b-5e57-bd55a0af90fd",
             "name": "NVIDIA A100-SXM4-80GB",
-            "temperature.gpu": 29,
+            "temperature.gpu": 27,
             "fan.speed": null,
-            "utilization.gpu": 34,
+            "utilization.gpu": 31,
             "utilization.enc": 0,
             "utilization.dec": 0,
-            "power.draw": 67,
+            "power.draw": 74,
             "enforced.power.limit": 400,
-            "memory.used": 2166,
+            "memory.used": 2168,
             "memory.total": 81920,
             "processes": [
                 {
@@ -1483,9 +1539,9 @@
                         "--out-json",
                         "results/GOWM_P9_BLOCK_B/full_SMILES_L_aug_ood_bond_motif_s0.json"
                     ],
-                    "gpu_memory_usage": 2148,
-                    "cpu_percent": 99.7,
-                    "cpu_memory_usage": 5429334016,
+                    "gpu_memory_usage": 2150,
+                    "cpu_percent": 109.3,
+                    "cpu_memory_usage": 5431631872,
                     "pid": 942255
                 }
             ]
@@ -1494,14 +1550,14 @@
             "index": 6,
             "uuid": "GPU-d500c992-513e-cf18-436a-19de0f61132c",
             "name": "NVIDIA A100-SXM4-80GB",
-            "temperature.gpu": 28,
+            "temperature.gpu": 50,
             "fan.speed": null,
-            "utilization.gpu": 0,
+            "utilization.gpu": 80,
             "utilization.enc": 0,
             "utilization.dec": 0,
-            "power.draw": 42,
+            "power.draw": 170,
             "enforced.power.limit": 400,
-            "memory.used": 73868,
+            "memory.used": 9782,
             "memory.total": 81920,
             "processes": [
                 {
@@ -1509,25 +1565,24 @@
                     "command": "python",
                     "full_command": [
                         "python",
-                        "scripts/train_h1.py",
+                        "scripts/train_smiles_baseline.py",
                         "--experiment-id",
                         "GOWM_P9_BLOCK_D",
-                        "--models",
-                        "M1_atom_bond",
+                        "--model-tag",
+                        "SMILES_Transformer_Large_aug",
                         "--data-dir",
                         "data/processed/uspto_mit_splits",
-                        "--splits",
+                        "--split",
                         "official",
                         "--d-model",
                         "256",
-                        "--n-gnn",
-                        "6",
-                        "--n-cross",
-                        "3",
-                        "--n-heads",
+                        "--nhead",
                         "8",
-                        "--num-elem-types",
-                        "24",
+                        "--num-layers",
+                        "6",
+                        "--dim-feedforward",
+                        "1024",
+                        "--aug-random-smiles",
                         "--train-max-n",
                         "100000",
                         "--val-max-n",
@@ -1537,27 +1592,29 @@
                         "--perm-eval-n",
                         "200",
                         "--epochs",
-                        "15",
+                        "45",
                         "--batch-size",
                         "128",
                         "--lr",
-                        "7e-4",
+                        "5e-4",
                         "--warmup-epochs",
-                        "2",
+                        "3",
                         "--dropout",
                         "0.10",
                         "--num-workers",
                         "4",
                         "--amp-bf16",
+                        "--beam-size",
+                        "5",
                         "--seed",
                         "0",
                         "--out-json",
-                        "results/GOWM_P9_BLOCK_D/uspto_mit_M1_L_s0.json"
+                        "results/GOWM_P9_BLOCK_D/uspto_mit_SMILES_L_aug_s0.json"
                     ],
-                    "gpu_memory_usage": 73846,
-                    "cpu_percent": 99.7,
-                    "cpu_memory_usage": 7523868672,
-                    "pid": 846738
+                    "gpu_memory_usage": 9766,
+                    "cpu_percent": 99.5,
+                    "cpu_memory_usage": 6715305984,
+                    "pid": 974786
                 }
             ]
         }
@@ -1565,16 +1622,16 @@
 },
     "cluster43": {
     "hostname": "cluster43",
-    "query_time": "2026-12-21T08:00:11.290433",
+    "query_time": "2026-12-21T08:15:11.849285",
     "gpus": [
         {
             "index": 0,
             "uuid": "GPU-e75acfd2-7996-c112-41b8-26ff2ae7321c",
             "name": "NVIDIA A100-SXM4-80GB",
-            "temperature.gpu": 36,
+            "temperature.gpu": 33,
             "fan.speed": null,
-            "utilization.gpu": 67,
-            "power.draw": 96,
+            "utilization.gpu": 63,
+            "power.draw": 101,
             "enforced.power.limit": 400,
             "memory.used": 3656,
             "memory.total": 81920,
@@ -1651,10 +1708,10 @@
             "index": 1,
             "uuid": "GPU-28f3110d-0632-682d-f3b5-c2281b026e42",
             "name": "NVIDIA A100-SXM4-80GB",
-            "temperature.gpu": 29,
+            "temperature.gpu": 26,
             "fan.speed": null,
             "utilization.gpu": 0,
-            "power.draw": 42,
+            "power.draw": 40,
             "enforced.power.limit": 400,
             "memory.used": 37565,
             "memory.total": 81920,
@@ -1677,19 +1734,19 @@
             "index": 2,
             "uuid": "GPU-6a3a2483-868b-6221-453d-05d4e81cf173",
             "name": "NVIDIA A100-SXM4-80GB",
-            "temperature.gpu": 28,
+            "temperature.gpu": 54,
             "fan.speed": null,
-            "utilization.gpu": 0,
-            "power.draw": 36,
+            "utilization.gpu": 100,
+            "power.draw": 230,
             "enforced.power.limit": 400,
-            "memory.used": 3141,
+            "memory.used": 73433,
             "memory.total": 81920,
             "processes": [
                 {
                     "username": "lyj2333",
-                    "command": "python3.12",
-                    "gpu_memory_usage": 1802,
-                    "pid": 608166
+                    "command": "python3",
+                    "gpu_memory_usage": 72094,
+                    "pid": 646657
                 },
                 {
                     "username": "chl",
@@ -1703,12 +1760,12 @@
             "index": 3,
             "uuid": "GPU-aa132e2c-447d-956e-bb3e-9264bccbbdc1",
             "name": "NVIDIA A100-SXM4-80GB",
-            "temperature.gpu": 36,
+            "temperature.gpu": 32,
             "fan.speed": null,
             "utilization.gpu": 99,
-            "power.draw": 91,
+            "power.draw": 82,
             "enforced.power.limit": 400,
-            "memory.used": 26424,
+            "memory.used": 26426,
             "memory.total": 81920,
             "processes": [
                 {
@@ -1720,7 +1777,7 @@
                 {
                     "username": "heyx25-srt",
                     "command": "N_Island_0",
-                    "gpu_memory_usage": 3588,
+                    "gpu_memory_usage": 3590,
                     "pid": 3513189
                 },
                 {
@@ -1762,7 +1819,7 @@
                 {
                     "username": "heyx25-srt",
                     "command": "N_Island_0",
-                    "gpu_memory_usage": 3588,
+                    "gpu_memory_usage": 3590,
                     "pid": 3513189
                 },
                 {
@@ -1801,10 +1858,10 @@
             "index": 4,
             "uuid": "GPU-3fde1bf5-9514-7461-9658-e563f9348787",
             "name": "NVIDIA A100-SXM4-80GB",
-            "temperature.gpu": 29,
+            "temperature.gpu": 25,
             "fan.speed": null,
             "utilization.gpu": 0,
-            "power.draw": 43,
+            "power.draw": 42,
             "enforced.power.limit": 400,
             "memory.used": 42171,
             "memory.total": 81920,
@@ -1834,18 +1891,18 @@
     "cluster44": {},
     "cluster45": {
     "hostname": "cluster45",
-    "query_time": "2026-12-21T16:00:32.958821",
+    "query_time": "2026-12-21T16:15:37.686573",
     "gpus": [
         {
             "index": 0,
             "uuid": "GPU-c01c1d12-71f1-856f-0471-31dbd8d19e54",
             "name": "NVIDIA A100-SXM4-40GB",
-            "temperature.gpu": 37,
+            "temperature.gpu": 33,
             "fan.speed": null,
             "utilization.gpu": 99,
-            "power.draw": 80,
+            "power.draw": 88,
             "enforced.power.limit": 400,
-            "memory.used": 24219,
+            "memory.used": 23215,
             "memory.total": 40960,
             "processes": [
                 {
@@ -1857,50 +1914,50 @@
                 {
                     "username": "ftt",
                     "command": "N_Island_1",
-                    "gpu_memory_usage": 4132,
+                    "gpu_memory_usage": 4128,
                     "pid": 2410999
                 },
                 {
                     "username": "ftt",
                     "command": "python",
                     "gpu_memory_usage": 2322,
-                    "pid": 2800086
+                    "pid": 2849577
                 },
                 {
                     "username": "ftt",
                     "command": "N_Island_0",
-                    "gpu_memory_usage": 4811,
-                    "pid": 2800615
+                    "gpu_memory_usage": 4831,
+                    "pid": 2850146
                 },
                 {
                     "username": "ftt",
                     "command": "python",
-                    "gpu_memory_usage": 4470,
-                    "pid": 2809775
+                    "gpu_memory_usage": 4466,
+                    "pid": 2861933
                 },
                 {
                     "username": "ftt",
                     "command": "N_Island_0",
-                    "gpu_memory_usage": 5957,
-                    "pid": 2810450
+                    "gpu_memory_usage": 4944,
+                    "pid": 2864330
                 },
                 {
                     "username": "ftt",
                     "command": "N_Island_1",
-                    "gpu_memory_usage": 4132,
+                    "gpu_memory_usage": 4128,
                     "pid": 2410999
                 },
                 {
                     "username": "ftt",
                     "command": "N_Island_0",
-                    "gpu_memory_usage": 4811,
-                    "pid": 2800615
+                    "gpu_memory_usage": 4831,
+                    "pid": 2850146
                 },
                 {
                     "username": "ftt",
                     "command": "N_Island_0",
-                    "gpu_memory_usage": 5957,
-                    "pid": 2810450
+                    "gpu_memory_usage": 4944,
+                    "pid": 2864330
                 }
             ]
         },
@@ -1908,12 +1965,12 @@
             "index": 1,
             "uuid": "GPU-1ad935d5-64fa-d02d-a80d-90b59a58421a",
             "name": "NVIDIA A100-SXM4-40GB",
-            "temperature.gpu": 35,
+            "temperature.gpu": 31,
             "fan.speed": null,
             "utilization.gpu": 99,
             "power.draw": 67,
             "enforced.power.limit": 400,
-            "memory.used": 13164,
+            "memory.used": 28133,
             "memory.total": 40960,
             "processes": [
                 {
@@ -1925,32 +1982,74 @@
                 {
                     "username": "ftt",
                     "command": "N_Island_1",
-                    "gpu_memory_usage": 4191,
+                    "gpu_memory_usage": 4230,
                     "pid": 2412108
                 },
                 {
                     "username": "ftt",
                     "command": "python",
-                    "gpu_memory_usage": 2006,
-                    "pid": 2816993
+                    "gpu_memory_usage": 2324,
+                    "pid": 2819024
                 },
                 {
                     "username": "ftt",
                     "command": "N_Island_0",
-                    "gpu_memory_usage": 4536,
-                    "pid": 2817514
+                    "gpu_memory_usage": 5047,
+                    "pid": 2819559
+                },
+                {
+                    "username": "marszhao-srt",
+                    "command": "python",
+                    "gpu_memory_usage": 3038,
+                    "pid": 2825547
+                },
+                {
+                    "username": "mwq24-srt",
+                    "command": "U_Mall_0",
+                    "gpu_memory_usage": 1959,
+                    "pid": 2843875
+                },
+                {
+                    "username": "ftt",
+                    "command": "python",
+                    "gpu_memory_usage": 2006,
+                    "pid": 2857391
+                },
+                {
+                    "username": "ftt",
+                    "command": "N_Island_0",
+                    "gpu_memory_usage": 4876,
+                    "pid": 2858108
+                },
+                {
+                    "username": "mwq24-srt",
+                    "command": "python",
+                    "gpu_memory_usage": 2156,
+                    "pid": 2863806
                 },
                 {
                     "username": "ftt",
                     "command": "N_Island_1",
-                    "gpu_memory_usage": 4191,
+                    "gpu_memory_usage": 4230,
                     "pid": 2412108
                 },
                 {
                     "username": "ftt",
                     "command": "N_Island_0",
-                    "gpu_memory_usage": 4536,
-                    "pid": 2817514
+                    "gpu_memory_usage": 5047,
+                    "pid": 2819559
+                },
+                {
+                    "username": "mwq24-srt",
+                    "command": "U_Mall_0",
+                    "gpu_memory_usage": 1959,
+                    "pid": 2843875
+                },
+                {
+                    "username": "ftt",
+                    "command": "N_Island_0",
+                    "gpu_memory_usage": 4876,
+                    "pid": 2858108
                 }
             ]
         },
@@ -1958,12 +2057,12 @@
             "index": 2,
             "uuid": "GPU-9315030f-aadd-db04-2f57-74546347dede",
             "name": "NVIDIA A100-SXM4-40GB",
-            "temperature.gpu": 36,
+            "temperature.gpu": 33,
             "fan.speed": null,
             "utilization.gpu": 99,
-            "power.draw": 75,
+            "power.draw": 79,
             "enforced.power.limit": 400,
-            "memory.used": 23095,
+            "memory.used": 23584,
             "memory.total": 40960,
             "processes": [
                 {
@@ -1975,20 +2074,8 @@
                 {
                     "username": "ftt",
                     "command": "N_Island_1",
-                    "gpu_memory_usage": 4231,
+                    "gpu_memory_usage": 4266,
                     "pid": 2412091
-                },
-                {
-                    "username": "ftt",
-                    "command": "python",
-                    "gpu_memory_usage": 2322,
-                    "pid": 2792172
-                },
-                {
-                    "username": "ftt",
-                    "command": "N_Island_0",
-                    "gpu_memory_usage": 4744,
-                    "pid": 2792614
                 },
                 {
                     "username": "ftt",
@@ -1999,8 +2086,20 @@
                 {
                     "username": "ftt",
                     "command": "N_Island_1",
-                    "gpu_memory_usage": 4951,
+                    "gpu_memory_usage": 5329,
                     "pid": 2803075
+                },
+                {
+                    "username": "ftt",
+                    "command": "python",
+                    "gpu_memory_usage": 2322,
+                    "pid": 2844117
+                },
+                {
+                    "username": "ftt",
+                    "command": "N_Island_0",
+                    "gpu_memory_usage": 4798,
+                    "pid": 2845654
                 },
                 {
                     "username": "ftt",
@@ -2017,7 +2116,7 @@
                 {
                     "username": "ftt",
                     "command": "N_Island_1",
-                    "gpu_memory_usage": 4231,
+                    "gpu_memory_usage": 4266,
                     "pid": 2412091
                 },
                 {
@@ -2028,51 +2127,63 @@
                 },
                 {
                     "username": "ftt",
-                    "command": "N_Island_0",
-                    "gpu_memory_usage": 6,
-                    "pid": 2788750
-                },
-                {
-                    "username": "ftt",
-                    "command": "N_Island_0",
-                    "gpu_memory_usage": 4744,
-                    "pid": 2792614
-                },
-                {
-                    "username": "ftt",
                     "command": "N_Island_1",
-                    "gpu_memory_usage": 6,
-                    "pid": 2795517
-                },
-                {
-                    "username": "ftt",
-                    "command": "N_Island_0",
-                    "gpu_memory_usage": 6,
-                    "pid": 2800615
-                },
-                {
-                    "username": "ftt",
-                    "command": "N_Island_0",
-                    "gpu_memory_usage": 6,
-                    "pid": 2801882
-                },
-                {
-                    "username": "ftt",
-                    "command": "N_Island_1",
-                    "gpu_memory_usage": 4951,
+                    "gpu_memory_usage": 5329,
                     "pid": 2803075
                 },
                 {
                     "username": "ftt",
                     "command": "N_Island_0",
                     "gpu_memory_usage": 6,
-                    "pid": 2810450
+                    "pid": 2819559
+                },
+                {
+                    "username": "mwq24-srt",
+                    "command": "U_Mall_0",
+                    "gpu_memory_usage": 6,
+                    "pid": 2843875
+                },
+                {
+                    "username": "ftt",
+                    "command": "N_Island_0",
+                    "gpu_memory_usage": 4798,
+                    "pid": 2845654
                 },
                 {
                     "username": "ftt",
                     "command": "N_Island_0",
                     "gpu_memory_usage": 6,
-                    "pid": 2817514
+                    "pid": 2850146
+                },
+                {
+                    "username": "ftt",
+                    "command": "N_Island_0",
+                    "gpu_memory_usage": 6,
+                    "pid": 2858108
+                },
+                {
+                    "username": "ftt",
+                    "command": "N_Island_0",
+                    "gpu_memory_usage": 6,
+                    "pid": 2862109
+                },
+                {
+                    "username": "ftt",
+                    "command": "N_Island_0",
+                    "gpu_memory_usage": 6,
+                    "pid": 2862147
+                },
+                {
+                    "username": "ftt",
+                    "command": "N_Island_0",
+                    "gpu_memory_usage": 6,
+                    "pid": 2864330
+                },
+                {
+                    "username": "ftt",
+                    "command": "N_Island_0",
+                    "gpu_memory_usage": 6,
+                    "pid": 2866798
                 }
             ]
         },
@@ -2080,10 +2191,10 @@
             "index": 3,
             "uuid": "GPU-bee4df84-a5fc-bd8b-9c6f-ddef0f6c40f4",
             "name": "NVIDIA A100-SXM4-40GB",
-            "temperature.gpu": 60,
+            "temperature.gpu": 57,
             "fan.speed": null,
-            "utilization.gpu": 99,
-            "power.draw": 257,
+            "utilization.gpu": 97,
+            "power.draw": 244,
             "enforced.power.limit": 400,
             "memory.used": 31659,
             "memory.total": 40960,
@@ -2100,10 +2211,10 @@
             "index": 4,
             "uuid": "GPU-bd41991a-4b5b-e97b-e6a5-c2f43d1fb859",
             "name": "NVIDIA A100-SXM4-40GB",
-            "temperature.gpu": 58,
+            "temperature.gpu": 54,
             "fan.speed": null,
-            "utilization.gpu": 100,
-            "power.draw": 203,
+            "utilization.gpu": 99,
+            "power.draw": 232,
             "enforced.power.limit": 400,
             "memory.used": 31651,
             "memory.total": 40960,
@@ -2120,12 +2231,12 @@
             "index": 5,
             "uuid": "GPU-af9aa1d1-a96d-dc23-d910-01ab5217cb95",
             "name": "NVIDIA A100-SXM4-40GB",
-            "temperature.gpu": 49,
+            "temperature.gpu": 51,
             "fan.speed": null,
             "utilization.gpu": 100,
-            "power.draw": 127,
+            "power.draw": 178,
             "enforced.power.limit": 400,
-            "memory.used": 24050,
+            "memory.used": 28682,
             "memory.total": 40960,
             "processes": [
                 {
@@ -2143,38 +2254,38 @@
                 {
                     "username": "ftt",
                     "command": "N_Island_1",
-                    "gpu_memory_usage": 4156,
+                    "gpu_memory_usage": 4201,
                     "pid": 2329371
                 },
                 {
                     "username": "marszhao-srt",
                     "command": "python",
-                    "gpu_memory_usage": 4304,
+                    "gpu_memory_usage": 13224,
                     "pid": 2638215
                 },
                 {
                     "username": "ftt",
                     "command": "python",
-                    "gpu_memory_usage": 4468,
-                    "pid": 2788107
+                    "gpu_memory_usage": 2888,
+                    "pid": 2861068
                 },
                 {
                     "username": "ftt",
                     "command": "N_Island_0",
-                    "gpu_memory_usage": 6431,
-                    "pid": 2788750
+                    "gpu_memory_usage": 3678,
+                    "pid": 2862109
                 },
                 {
                     "username": "ftt",
                     "command": "N_Island_1",
-                    "gpu_memory_usage": 4156,
+                    "gpu_memory_usage": 4201,
                     "pid": 2329371
                 },
                 {
                     "username": "ftt",
                     "command": "N_Island_0",
-                    "gpu_memory_usage": 6431,
-                    "pid": 2788750
+                    "gpu_memory_usage": 3678,
+                    "pid": 2862109
                 }
             ]
         },
@@ -2182,49 +2293,49 @@
             "index": 6,
             "uuid": "GPU-6257d0d6-4f92-b65a-bbff-8b0b2143dd48",
             "name": "NVIDIA A100-SXM4-40GB",
-            "temperature.gpu": 36,
+            "temperature.gpu": 33,
             "fan.speed": null,
             "utilization.gpu": 99,
-            "power.draw": 85,
+            "power.draw": 66,
             "enforced.power.limit": 400,
-            "memory.used": 15444,
+            "memory.used": 11539,
             "memory.total": 40960,
             "processes": [
                 {
                     "username": "ftt",
                     "command": "python",
-                    "gpu_memory_usage": 2006,
-                    "pid": 2795179
+                    "gpu_memory_usage": 1788,
+                    "pid": 2861532
                 },
                 {
                     "username": "ftt",
-                    "command": "N_Island_1",
-                    "gpu_memory_usage": 5304,
-                    "pid": 2795517
+                    "command": "N_Island_0",
+                    "gpu_memory_usage": 2997,
+                    "pid": 2862147
                 },
                 {
                     "username": "ftt",
                     "command": "python",
-                    "gpu_memory_usage": 2322,
-                    "pid": 2800625
+                    "gpu_memory_usage": 2006,
+                    "pid": 2865750
                 },
                 {
                     "username": "ftt",
                     "command": "N_Island_0",
-                    "gpu_memory_usage": 4995,
-                    "pid": 2801882
-                },
-                {
-                    "username": "ftt",
-                    "command": "N_Island_1",
-                    "gpu_memory_usage": 5304,
-                    "pid": 2795517
+                    "gpu_memory_usage": 3935,
+                    "pid": 2866798
                 },
                 {
                     "username": "ftt",
                     "command": "N_Island_0",
-                    "gpu_memory_usage": 4995,
-                    "pid": 2801882
+                    "gpu_memory_usage": 2997,
+                    "pid": 2862147
+                },
+                {
+                    "username": "ftt",
+                    "command": "N_Island_0",
+                    "gpu_memory_usage": 3935,
+                    "pid": 2866798
                 }
             ]
         }
@@ -2232,24 +2343,24 @@
 },
     "cluster46": {
     "hostname": "cluster46",
-    "query_time": "2026-12-21T08:00:35.989400",
+    "query_time": "2026-12-21T08:15:40.668622",
     "gpus": [
         {
             "index": 0,
             "name": "Ascend-910B3",
-            "temperature.gpu": 39.0,
+            "temperature.gpu": 33.0,
             "bus_id": "0000:C1:00.0",
-            "utilization.gpu": 14.0,
-            "memory.used": 39106,
+            "utilization.gpu": 6.0,
+            "memory.used": 41042,
             "memory.total": 65536
         },
         {
             "index": 1,
             "name": "Ascend-910B3",
-            "temperature.gpu": 35.0,
+            "temperature.gpu": 32.0,
             "bus_id": "0000:C2:00.0",
             "utilization.gpu": 2.0,
-            "memory.used": 27798,
+            "memory.used": 29496,
             "memory.total": 65536
         },
         {
@@ -2257,52 +2368,52 @@
             "name": "Ascend-910B3",
             "temperature.gpu": 36.0,
             "bus_id": "0000:81:00.0",
-            "utilization.gpu": 13.0,
+            "utilization.gpu": 18.0,
             "memory.used": 53291,
             "memory.total": 65536
         },
         {
             "index": 3,
             "name": "Ascend-910B3",
-            "temperature.gpu": 41.0,
+            "temperature.gpu": 36.0,
             "bus_id": "0000:82:00.0",
-            "utilization.gpu": 9.0,
+            "utilization.gpu": 4.0,
             "memory.used": 51309,
             "memory.total": 65536
         },
         {
             "index": 4,
             "name": "Ascend-910B3",
-            "temperature.gpu": 44.0,
+            "temperature.gpu": 41.0,
             "bus_id": "0000:01:00.0",
-            "utilization.gpu": 0.0,
-            "memory.used": 52562,
+            "utilization.gpu": 32.0,
+            "memory.used": 52561,
             "memory.total": 65536
         },
         {
             "index": 5,
             "name": "Ascend-910B3",
-            "temperature.gpu": 38.0,
+            "temperature.gpu": 35.0,
             "bus_id": "0000:02:00.0",
             "utilization.gpu": 0.0,
-            "memory.used": 41729,
+            "memory.used": 41731,
             "memory.total": 65536
         },
         {
             "index": 6,
             "name": "Ascend-910B3",
-            "temperature.gpu": 38.0,
+            "temperature.gpu": 34.0,
             "bus_id": "0000:41:00.0",
             "utilization.gpu": 0.0,
-            "memory.used": 40151,
+            "memory.used": 40152,
             "memory.total": 65536
         },
         {
             "index": 7,
             "name": "Ascend-910B3",
-            "temperature.gpu": 43.0,
+            "temperature.gpu": 40.0,
             "bus_id": "0000:42:00.0",
-            "utilization.gpu": 0.0,
+            "utilization.gpu": 4.0,
             "memory.used": 48079,
             "memory.total": 65536
         }
@@ -2310,15 +2421,93 @@
 },
     "cluster47": {
     "hostname": "cluster47",
-    "query_time": "2026-12-21T08:00:38.572596",
+    "query_time": "2026-12-21T08:15:43.209989",
     "gpus": [
         {
             "index": 0,
             "name": "Ascend-910B3",
-            "temperature.gpu": 37.0,
+            "temperature.gpu": 35.0,
             "bus_id": "0000:C1:00.0",
-            "utilization.gpu": 4.0,
+            "utilization.gpu": 12.0,
             "memory.used": 58373,
+            "memory.total": 65536
+        },
+        {
+            "index": 1,
+            "name": "Ascend-910B3",
+            "temperature.gpu": 33.0,
+            "bus_id": "0000:C2:00.0",
+            "utilization.gpu": 18.0,
+            "memory.used": 58372,
+            "memory.total": 65536
+        },
+        {
+            "index": 2,
+            "name": "Ascend-910B3",
+            "temperature.gpu": 32.0,
+            "bus_id": "0000:81:00.0",
+            "utilization.gpu": 1.0,
+            "memory.used": 58371,
+            "memory.total": 65536
+        },
+        {
+            "index": 3,
+            "name": "Ascend-910B3",
+            "temperature.gpu": 33.0,
+            "bus_id": "0000:82:00.0",
+            "utilization.gpu": 28.0,
+            "memory.used": 58375,
+            "memory.total": 65536
+        },
+        {
+            "index": 4,
+            "name": "Ascend-910B3",
+            "temperature.gpu": 39.0,
+            "bus_id": "0000:01:00.0",
+            "utilization.gpu": 0.0,
+            "memory.used": 58373,
+            "memory.total": 65536
+        },
+        {
+            "index": 5,
+            "name": "Ascend-910B3",
+            "temperature.gpu": 42.0,
+            "bus_id": "0000:02:00.0",
+            "utilization.gpu": 41.0,
+            "memory.used": 58370,
+            "memory.total": 65536
+        },
+        {
+            "index": 6,
+            "name": "Ascend-910B3",
+            "temperature.gpu": 37.0,
+            "bus_id": "0000:41:00.0",
+            "utilization.gpu": 0.0,
+            "memory.used": 58372,
+            "memory.total": 65536
+        },
+        {
+            "index": 7,
+            "name": "Ascend-910B3",
+            "temperature.gpu": 41.0,
+            "bus_id": "0000:42:00.0",
+            "utilization.gpu": 27.0,
+            "memory.used": 58372,
+            "memory.total": 65536
+        }
+    ]
+},
+    "cluster48": {
+    "hostname": "cluster48",
+    "query_time": "2026-12-21T08:15:45.827787",
+    "gpus": [
+        {
+            "index": 0,
+            "name": "Ascend-910B3",
+            "temperature.gpu": 33.0,
+            "bus_id": "0000:C1:00.0",
+            "utilization.gpu": 0.0,
+            "memory.used": 38970,
             "memory.total": 65536
         },
         {
@@ -2326,8 +2515,8 @@
             "name": "Ascend-910B3",
             "temperature.gpu": 36.0,
             "bus_id": "0000:C2:00.0",
-            "utilization.gpu": 12.0,
-            "memory.used": 58372,
+            "utilization.gpu": 0.0,
+            "memory.used": 39604,
             "memory.total": 65536
         },
         {
@@ -2335,44 +2524,44 @@
             "name": "Ascend-910B3",
             "temperature.gpu": 35.0,
             "bus_id": "0000:81:00.0",
-            "utilization.gpu": 12.0,
-            "memory.used": 58371,
+            "utilization.gpu": 0.0,
+            "memory.used": 38419,
             "memory.total": 65536
         },
         {
             "index": 3,
             "name": "Ascend-910B3",
-            "temperature.gpu": 36.0,
+            "temperature.gpu": 35.0,
             "bus_id": "0000:82:00.0",
+            "utilization.gpu": 0.0,
+            "memory.used": 37212,
+            "memory.total": 65536
+        },
+        {
+            "index": 4,
+            "name": "Ascend-910B3",
+            "temperature.gpu": 41.0,
+            "bus_id": "0000:01:00.0",
+            "utilization.gpu": 0.0,
+            "memory.used": 57648,
+            "memory.total": 65536
+        },
+        {
+            "index": 5,
+            "name": "Ascend-910B3",
+            "temperature.gpu": 41.0,
+            "bus_id": "0000:02:00.0",
+            "utilization.gpu": 0.0,
+            "memory.used": 54062,
+            "memory.total": 65536
+        },
+        {
+            "index": 6,
+            "name": "Ascend-910B3",
+            "temperature.gpu": 41.0,
+            "bus_id": "0000:41:00.0",
             "utilization.gpu": 1.0,
-            "memory.used": 58374,
-            "memory.total": 65536
-        },
-        {
-            "index": 4,
-            "name": "Ascend-910B3",
-            "temperature.gpu": 44.0,
-            "bus_id": "0000:01:00.0",
-            "utilization.gpu": 26.0,
-            "memory.used": 58374,
-            "memory.total": 65536
-        },
-        {
-            "index": 5,
-            "name": "Ascend-910B3",
-            "temperature.gpu": 43.0,
-            "bus_id": "0000:02:00.0",
-            "utilization.gpu": 0.0,
-            "memory.used": 58370,
-            "memory.total": 65536
-        },
-        {
-            "index": 6,
-            "name": "Ascend-910B3",
-            "temperature.gpu": 44.0,
-            "bus_id": "0000:41:00.0",
-            "utilization.gpu": 33.0,
-            "memory.used": 58372,
+            "memory.used": 36434,
             "memory.total": 65536
         },
         {
@@ -2380,86 +2569,8 @@
             "name": "Ascend-910B3",
             "temperature.gpu": 41.0,
             "bus_id": "0000:42:00.0",
-            "utilization.gpu": 0.0,
-            "memory.used": 58371,
-            "memory.total": 65536
-        }
-    ]
-},
-    "cluster48": {
-    "hostname": "cluster48",
-    "query_time": "2026-12-21T08:00:41.200608",
-    "gpus": [
-        {
-            "index": 0,
-            "name": "Ascend-910B3",
-            "temperature.gpu": 37.0,
-            "bus_id": "0000:C1:00.0",
-            "utilization.gpu": 5.0,
-            "memory.used": 30718,
-            "memory.total": 65536
-        },
-        {
-            "index": 1,
-            "name": "Ascend-910B3",
-            "temperature.gpu": 39.0,
-            "bus_id": "0000:C2:00.0",
-            "utilization.gpu": 5.0,
-            "memory.used": 37455,
-            "memory.total": 65536
-        },
-        {
-            "index": 2,
-            "name": "Ascend-910B3",
-            "temperature.gpu": 41.0,
-            "bus_id": "0000:81:00.0",
-            "utilization.gpu": 7.0,
-            "memory.used": 40933,
-            "memory.total": 65536
-        },
-        {
-            "index": 3,
-            "name": "Ascend-910B3",
-            "temperature.gpu": 39.0,
-            "bus_id": "0000:82:00.0",
-            "utilization.gpu": 8.0,
-            "memory.used": 33656,
-            "memory.total": 65536
-        },
-        {
-            "index": 4,
-            "name": "Ascend-910B3",
-            "temperature.gpu": 45.0,
-            "bus_id": "0000:01:00.0",
-            "utilization.gpu": 8.0,
-            "memory.used": 53790,
-            "memory.total": 65536
-        },
-        {
-            "index": 5,
-            "name": "Ascend-910B3",
-            "temperature.gpu": 45.0,
-            "bus_id": "0000:02:00.0",
-            "utilization.gpu": 10.0,
-            "memory.used": 56380,
-            "memory.total": 65536
-        },
-        {
-            "index": 6,
-            "name": "Ascend-910B3",
-            "temperature.gpu": 44.0,
-            "bus_id": "0000:41:00.0",
             "utilization.gpu": 4.0,
-            "memory.used": 40197,
-            "memory.total": 65536
-        },
-        {
-            "index": 7,
-            "name": "Ascend-910B3",
-            "temperature.gpu": 44.0,
-            "bus_id": "0000:42:00.0",
-            "utilization.gpu": 10.0,
-            "memory.used": 49075,
+            "memory.used": 49019,
             "memory.total": 65536
         }
     ]
@@ -2467,18 +2578,18 @@
     "cluster49": {
     "hostname": "cluster49",
     "driver_version": "535.288.01",
-    "query_time": "2026-12-21T16:00:42.841646",
+    "query_time": "2026-12-21T16:15:47.494844",
     "gpus": [
         {
             "index": 0,
             "uuid": "GPU-422df512-2ec4-127e-4d88-345f5474909f",
             "name": "NVIDIA A100-SXM4-40GB",
-            "temperature.gpu": 27,
+            "temperature.gpu": 23,
             "fan.speed": null,
             "utilization.gpu": 0,
             "utilization.enc": 0,
             "utilization.dec": 0,
-            "power.draw": 31,
+            "power.draw": 30,
             "enforced.power.limit": 400,
             "memory.used": 18,
             "memory.total": 40960,
@@ -2514,12 +2625,12 @@
             "index": 1,
             "uuid": "GPU-56bce003-473e-2b96-d529-7329446ea54a",
             "name": "NVIDIA A100-SXM4-40GB",
-            "temperature.gpu": 63,
+            "temperature.gpu": 57,
             "fan.speed": null,
-            "utilization.gpu": 99,
+            "utilization.gpu": 100,
             "utilization.enc": 0,
             "utilization.dec": 0,
-            "power.draw": 243,
+            "power.draw": 242,
             "enforced.power.limit": 400,
             "memory.used": 11097,
             "memory.total": 40960,
@@ -2538,7 +2649,7 @@
                         "s1_ratio80_summary_e40"
                     ],
                     "gpu_memory_usage": 5536,
-                    "cpu_percent": 99.2,
+                    "cpu_percent": 99.1,
                     "cpu_memory_usage": 1371406336,
                     "pid": 1372439
                 },
@@ -2591,12 +2702,12 @@
             "index": 2,
             "uuid": "GPU-eabc0e91-d0db-18b0-59f2-d591f336cc08",
             "name": "NVIDIA A100-SXM4-40GB",
-            "temperature.gpu": 58,
+            "temperature.gpu": 52,
             "fan.speed": null,
             "utilization.gpu": 100,
             "utilization.enc": 0,
             "utilization.dec": 0,
-            "power.draw": 223,
+            "power.draw": 218,
             "enforced.power.limit": 400,
             "memory.used": 11097,
             "memory.total": 40960,
@@ -2668,12 +2779,12 @@
             "index": 3,
             "uuid": "GPU-7b0f8db8-a64f-b3f0-5e1b-b367746e98e1",
             "name": "NVIDIA A100-SXM4-40GB",
-            "temperature.gpu": 56,
+            "temperature.gpu": 52,
             "fan.speed": null,
-            "utilization.gpu": 96,
+            "utilization.gpu": 74,
             "utilization.enc": 0,
             "utilization.dec": 0,
-            "power.draw": 233,
+            "power.draw": 241,
             "enforced.power.limit": 400,
             "memory.used": 5587,
             "memory.total": 39936,
@@ -2692,8 +2803,8 @@
                         "s2_balance50_summary"
                     ],
                     "gpu_memory_usage": 5536,
-                    "cpu_percent": 97.1,
-                    "cpu_memory_usage": 1365307392,
+                    "cpu_percent": 105.5,
+                    "cpu_memory_usage": 1366196224,
                     "pid": 1700649
                 },
                 {
@@ -2741,8 +2852,8 @@
                         "-ExecCmds=r.RayTracing=0;r.RayTracing.ForceAllRayTracingEffects=0;r.Lumen.Reflections.Allow=0;r.Lumen.DiffuseIndirect.Allow=0;r.Shadow.Virtual.Enable=0;r.ShadowQuality=0;r.Streaming.PoolSize=256;r.MipMapLODBias=2;r.SkeletalMeshLODBias=2;r.StaticMeshLODDistanceScale=2;r.ScreenPercentage=40;r.PostProcessAAQuality=0;r.MotionBlurQuality=0;r.BloomQuality=0;r.EyeAdaptationQuality=0;r.AmbientOcclusionLevels=0;r.SSR.Quality=0;r.VolumetricFog=0;sg.ViewDistanceQuality=0;sg.AntiAliasingQuality=0;sg.ShadowQuality=0;sg.GlobalIlluminationQuality=0;sg.ReflectionQuality=0;sg.PostProcessQuality=0;sg.TextureQuality=0;sg.EffectsQuality=0;sg.FoliageQuality=0;sg.ShadingQuality=0"
                     ],
                     "gpu_memory_usage": 6,
-                    "cpu_percent": 39.2,
-                    "cpu_memory_usage": 3924107264,
+                    "cpu_percent": 38.8,
+                    "cpu_memory_usage": 3949879296,
                     "pid": 2780171
                 },
                 {
@@ -2765,8 +2876,8 @@
                         "-ExecCmds=r.RayTracing=0;r.RayTracing.ForceAllRayTracingEffects=0;r.Lumen.Reflections.Allow=0;r.Lumen.DiffuseIndirect.Allow=0;r.Shadow.Virtual.Enable=0;r.ShadowQuality=0;r.Streaming.PoolSize=256;r.MipMapLODBias=2;r.SkeletalMeshLODBias=2;r.StaticMeshLODDistanceScale=2;r.ScreenPercentage=40;r.PostProcessAAQuality=0;r.MotionBlurQuality=0;r.BloomQuality=0;r.EyeAdaptationQuality=0;r.AmbientOcclusionLevels=0;r.SSR.Quality=0;r.VolumetricFog=0;sg.ViewDistanceQuality=0;sg.AntiAliasingQuality=0;sg.ShadowQuality=0;sg.GlobalIlluminationQuality=0;sg.ReflectionQuality=0;sg.PostProcessQuality=0;sg.TextureQuality=0;sg.EffectsQuality=0;sg.FoliageQuality=0;sg.ShadingQuality=0"
                     ],
                     "gpu_memory_usage": 6,
-                    "cpu_percent": 39.5,
-                    "cpu_memory_usage": 4409884672,
+                    "cpu_percent": 175.8,
+                    "cpu_memory_usage": 4432277504,
                     "pid": 2783901
                 },
                 {
@@ -2789,8 +2900,8 @@
                         "-ExecCmds=r.RayTracing=0;r.RayTracing.ForceAllRayTracingEffects=0;r.Lumen.Reflections.Allow=0;r.Lumen.DiffuseIndirect.Allow=0;r.Shadow.Virtual.Enable=0;r.ShadowQuality=0;r.Streaming.PoolSize=256;r.MipMapLODBias=2;r.SkeletalMeshLODBias=2;r.StaticMeshLODDistanceScale=2;r.ScreenPercentage=40;r.PostProcessAAQuality=0;r.MotionBlurQuality=0;r.BloomQuality=0;r.EyeAdaptationQuality=0;r.AmbientOcclusionLevels=0;r.SSR.Quality=0;r.VolumetricFog=0;sg.ViewDistanceQuality=0;sg.AntiAliasingQuality=0;sg.ShadowQuality=0;sg.GlobalIlluminationQuality=0;sg.ReflectionQuality=0;sg.PostProcessQuality=0;sg.TextureQuality=0;sg.EffectsQuality=0;sg.FoliageQuality=0;sg.ShadingQuality=0"
                     ],
                     "gpu_memory_usage": 6,
-                    "cpu_percent": 49.6,
-                    "cpu_memory_usage": 2804809728,
+                    "cpu_percent": 29.5,
+                    "cpu_memory_usage": 2876211200,
                     "pid": 2996379
                 }
             ]
@@ -2799,14 +2910,14 @@
             "index": 4,
             "uuid": "GPU-b7b0960b-6600-86f5-0f2a-54f52da231e5",
             "name": "NVIDIA A100-PCIE-40GB",
-            "temperature.gpu": 54,
+            "temperature.gpu": 48,
             "fan.speed": null,
             "utilization.gpu": 100,
             "utilization.enc": 0,
             "utilization.dec": 0,
-            "power.draw": 231,
+            "power.draw": 203,
             "enforced.power.limit": 250,
-            "memory.used": 15055,
+            "memory.used": 15147,
             "memory.total": 40960,
             "processes": [
                 {
@@ -2823,7 +2934,7 @@
                         "s2_ratio90_plain"
                     ],
                     "gpu_memory_usage": 5536,
-                    "cpu_percent": 98.6,
+                    "cpu_percent": 97.7,
                     "cpu_memory_usage": 1360433152,
                     "pid": 1700662
                 },
@@ -2841,7 +2952,7 @@
                         "s2_ratio90_summary"
                     ],
                     "gpu_memory_usage": 5536,
-                    "cpu_percent": 98.7,
+                    "cpu_percent": 98.2,
                     "cpu_memory_usage": 1365196800,
                     "pid": 1765283
                 },
@@ -2864,9 +2975,9 @@
                         "-ForceRes",
                         "-ExecCmds=r.RayTracing=0;r.RayTracing.ForceAllRayTracingEffects=0;r.Lumen.Reflections.Allow=0;r.Lumen.DiffuseIndirect.Allow=0;r.Shadow.Virtual.Enable=0;r.ShadowQuality=0;r.Streaming.PoolSize=256;r.MipMapLODBias=2;r.SkeletalMeshLODBias=2;r.StaticMeshLODDistanceScale=2;r.ScreenPercentage=40;r.PostProcessAAQuality=0;r.MotionBlurQuality=0;r.BloomQuality=0;r.EyeAdaptationQuality=0;r.AmbientOcclusionLevels=0;r.SSR.Quality=0;r.VolumetricFog=0;sg.ViewDistanceQuality=0;sg.AntiAliasingQuality=0;sg.ShadowQuality=0;sg.GlobalIlluminationQuality=0;sg.ReflectionQuality=0;sg.PostProcessQuality=0;sg.TextureQuality=0;sg.EffectsQuality=0;sg.FoliageQuality=0;sg.ShadingQuality=0"
                     ],
-                    "gpu_memory_usage": 3871,
-                    "cpu_percent": 168.1,
-                    "cpu_memory_usage": 2804809728,
+                    "gpu_memory_usage": 3963,
+                    "cpu_percent": 39.5,
+                    "cpu_memory_usage": 2876211200,
                     "pid": 2996379
                 },
                 {
@@ -2900,14 +3011,14 @@
             "index": 5,
             "uuid": "GPU-9528e57b-2d62-2ba8-d88d-03fd895d4bf0",
             "name": "NVIDIA A100-PCIE-40GB",
-            "temperature.gpu": 58,
+            "temperature.gpu": 52,
             "fan.speed": null,
             "utilization.gpu": 100,
             "utilization.enc": 0,
             "utilization.dec": 0,
-            "power.draw": 224,
+            "power.draw": 226,
             "enforced.power.limit": 250,
-            "memory.used": 31395,
+            "memory.used": 31397,
             "memory.total": 40960,
             "processes": [
                 {
@@ -2924,7 +3035,7 @@
                         "s1_ratio95_plain_e40"
                     ],
                     "gpu_memory_usage": 5536,
-                    "cpu_percent": 98.1,
+                    "cpu_percent": 97.1,
                     "cpu_memory_usage": 1361866752,
                     "pid": 1669364
                 },
@@ -2942,7 +3053,7 @@
                         "s1_ratio999_summary_e40"
                     ],
                     "gpu_memory_usage": 5536,
-                    "cpu_percent": 108.4,
+                    "cpu_percent": 97.7,
                     "cpu_memory_usage": 1364353024,
                     "pid": 1679166
                 },
@@ -2982,9 +3093,9 @@
                         "-ForceRes",
                         "-ExecCmds=r.RayTracing=0;r.RayTracing.ForceAllRayTracingEffects=0;r.Lumen.Reflections.Allow=0;r.Lumen.DiffuseIndirect.Allow=0;r.Shadow.Virtual.Enable=0;r.ShadowQuality=0;r.Streaming.PoolSize=256;r.MipMapLODBias=2;r.SkeletalMeshLODBias=2;r.StaticMeshLODDistanceScale=2;r.ScreenPercentage=40;r.PostProcessAAQuality=0;r.MotionBlurQuality=0;r.BloomQuality=0;r.EyeAdaptationQuality=0;r.AmbientOcclusionLevels=0;r.SSR.Quality=0;r.VolumetricFog=0;sg.ViewDistanceQuality=0;sg.AntiAliasingQuality=0;sg.ShadowQuality=0;sg.GlobalIlluminationQuality=0;sg.ReflectionQuality=0;sg.PostProcessQuality=0;sg.TextureQuality=0;sg.EffectsQuality=0;sg.FoliageQuality=0;sg.ShadingQuality=0"
                     ],
-                    "gpu_memory_usage": 4508,
-                    "cpu_percent": 69.4,
-                    "cpu_memory_usage": 3924107264,
+                    "gpu_memory_usage": 4510,
+                    "cpu_percent": 39.4,
+                    "cpu_memory_usage": 3949879296,
                     "pid": 2780171
                 },
                 {
@@ -3018,12 +3129,12 @@
             "index": 6,
             "uuid": "GPU-f5bf7960-9ce3-4e10-975b-f3f5a4c7e0a1",
             "name": "NVIDIA A100-PCIE-40GB",
-            "temperature.gpu": 25,
+            "temperature.gpu": 21,
             "fan.speed": null,
             "utilization.gpu": 0,
             "utilization.enc": 0,
             "utilization.dec": 0,
-            "power.draw": 36,
+            "power.draw": 35,
             "enforced.power.limit": 250,
             "memory.used": 15,
             "memory.total": 40960,
@@ -3059,14 +3170,14 @@
             "index": 7,
             "uuid": "GPU-3d606978-6d00-06db-47fc-f7c41a46625d",
             "name": "NVIDIA A100-PCIE-40GB",
-            "temperature.gpu": 51,
+            "temperature.gpu": 45,
             "fan.speed": null,
             "utilization.gpu": 100,
             "utilization.enc": 0,
             "utilization.dec": 0,
-            "power.draw": 239,
+            "power.draw": 188,
             "enforced.power.limit": 250,
-            "memory.used": 18061,
+            "memory.used": 18063,
             "memory.total": 40960,
             "processes": [
                 {
@@ -3105,9 +3216,9 @@
                         "-ForceRes",
                         "-ExecCmds=r.RayTracing=0;r.RayTracing.ForceAllRayTracingEffects=0;r.Lumen.Reflections.Allow=0;r.Lumen.DiffuseIndirect.Allow=0;r.Shadow.Virtual.Enable=0;r.ShadowQuality=0;r.Streaming.PoolSize=256;r.MipMapLODBias=2;r.SkeletalMeshLODBias=2;r.StaticMeshLODDistanceScale=2;r.ScreenPercentage=40;r.PostProcessAAQuality=0;r.MotionBlurQuality=0;r.BloomQuality=0;r.EyeAdaptationQuality=0;r.AmbientOcclusionLevels=0;r.SSR.Quality=0;r.VolumetricFog=0;sg.ViewDistanceQuality=0;sg.AntiAliasingQuality=0;sg.ShadowQuality=0;sg.GlobalIlluminationQuality=0;sg.ReflectionQuality=0;sg.PostProcessQuality=0;sg.TextureQuality=0;sg.EffectsQuality=0;sg.FoliageQuality=0;sg.ShadingQuality=0"
                     ],
-                    "gpu_memory_usage": 5368,
-                    "cpu_percent": 157.9,
-                    "cpu_memory_usage": 4409913344,
+                    "gpu_memory_usage": 5370,
+                    "cpu_percent": 39.2,
+                    "cpu_memory_usage": 4432273408,
                     "pid": 2783901
                 },
                 {
@@ -3124,7 +3235,7 @@
                         "s2_ratio80_summary_e40"
                     ],
                     "gpu_memory_usage": 5536,
-                    "cpu_percent": 99.2,
+                    "cpu_percent": 98.8,
                     "cpu_memory_usage": 1360945152,
                     "pid": 2857734
                 },
